@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+vless://9c4c44fc-e7d6-4d76-a90e-2142b8cf8485@185.229.9.157:12319?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs&security=reality&sid=893c7d482c2d1ac0&sni=mob.trust.rumost.top&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%206087ms%20%7C%20%E2%86%930.0Mbps
