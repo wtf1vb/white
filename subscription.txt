@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+hysteria2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@85.118.161.80:4443?sni=dupecloud.cakecat.cc#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20345ms%20%7C%20%E2%86%930.0Mbps
