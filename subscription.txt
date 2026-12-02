@@ -2,4 +2,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://ce7a74f9-5f0c-401a-85e8-609400e84919@95.167.57.138:10492?encryption=none&fp=firefox&pbk=tlIYt2dRs0sqU8AedGUiC3Q53BIlrjO6mfkxeNhRqVk&security=reality&sid=8235ba5709d2d4c6&sni=passport.yandex.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201563ms%20%7C%20%E2%86%930.0Mbps
+vless://ce7a74f9-5f0c-401a-85e8-609400e84919@95.167.57.138:10492?encryption=none&fp=firefox&pbk=tlIYt2dRs0sqU8AedGUiC3Q53BIlrjO6mfkxeNhRqVk&security=reality&sid=8235ba5709d2d4c6&sni=passport.yandex.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%206487ms%20%7C%20%E2%86%930.0Mbps
+vless://2765f87d-9245-4109-9b29-b3750c8dce49@pawuk.belka.tv:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=pawuk.belka.tv&type=tcp&fp=ios#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%202906ms%20%7C%20%E2%86%930.0Mbps
+vless://0bd8c571-79e9-413a-8d82-e59ee8654834@main.novaencrypt.com:443?encryption=none&type=grpc&security=reality&sni=main.novaencrypt.com&pbk=_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs&sid=a2c90a606765ae2f&fp=firefox&serviceName=api.v1.StreamService#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20425ms%20%7C%20%E2%86%930.0Mbps
