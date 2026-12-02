@@ -2,4 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://10bda48a-5c5c-418b-9449-98bf6be1328e@road.balding-lenin.org:443?type=xhttp&security=reality&fp=firefox&pbk=udxS1qGaMlpiC840c-mThTvRkW3d-QFvx0g46HNH8x0&sid=e6f4&sni=road.balding-lenin.org&path=%2Fassets%2Fv50%2Fmedia&host=road.balding-lenin.org&mode=auto&extra=%7B&encryption=none#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%202056ms%20%7C%20%E2%86%930.0Mbps
