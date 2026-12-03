@@ -2,5 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20629ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20534ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20609ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20465ms%20%7C%20%E2%86%930.0Mbps
