@@ -2,4 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-hysteria2://cae9b12d-a79c-43bb-bc27-5e55aa954d0b@134.17.94.223:443?sni=by01.botovod.space#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%202497ms%20%7C%20%E2%86%930.0Mbps
