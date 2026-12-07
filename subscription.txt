@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+vless://11e4cd70-2201-000e-8813-321820be15ea@se-sto1.connect.accessboy.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=se-sto1.connect.accessboy.com&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0&fp=firefox&spx=/#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201516ms%20%7C%20%E2%86%930.0Mbps
