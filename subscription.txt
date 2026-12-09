@@ -2,5 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://5788c099-b46c-470b-b984-11a31a67ac64@217.16.31.193:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk&security=reality&sni=mxc.mtmajestic.space&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20801ms%20%7C%20%E2%86%930.0Mbps
-vless://5788c099-b46c-470b-b984-11a31a67ac64@acacia.gaznw.my:443?encryption=none&flow=xtls-rprx-vision&fp=qq&headerType=none&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&security=reality&sid=46da9a2868751b85&sni=acacia.gaznw.my&type=tcp#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%202205ms%20%7C%20%E2%86%930.0Mbps
