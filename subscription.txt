@@ -2,5 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://3dbeb78f-7efd-4d95-ad88-099f2a1223b8@178.250.243.188:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=V_Lc6dhzbhPfzXidPMfntqGgp-Dq-F7dJLUP3ao471U&security=reality&sni=majorik.arbyzbyz.top&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%203902ms%20%7C%20%E2%86%930.0Mbps
-vless://5788c099-b46c-470b-b984-11a31a67ac64@lake.gaznw.my:443?encryption=none&flow=xtls-rprx-vision&fp=qq&headerType=none&pbk=o-r78pJoatRHP5RGYhjxbhm-33lQWuf2jjlEs1L8sjQ&security=reality&sid=9987250e5611c0d2&sni=lake.gaznw.my&type=tcp#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20657ms%20%7C%20%E2%86%930.0Mbps
+vless://3dbeb78f-7efd-4d95-ad88-099f2a1223b8@178.250.243.188:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=V_Lc6dhzbhPfzXidPMfntqGgp-Dq-F7dJLUP3ao471U&security=reality&sni=majorik.arbyzbyz.top&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%204414ms%20%7C%20%E2%86%930.0Mbps
