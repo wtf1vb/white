@@ -2,5 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@79.174.92.180:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5d73hwUBkVYgpoy_H4Rsq64LqklNZB-mwXcMj2W7XV0&security=reality&sid=bd0772b42160b76b&sni=fi.xenovpn.top&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%205448ms%20%7C%20%E2%86%930.0Mbps
-vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@79.174.92.180:1443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Lvq56q6vq84q7H8S4AcKMOYfAd5BTPLD4ISPd5KQ_20&security=reality&sni=nl.waterof.shop&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%203699ms%20%7C%20%E2%86%930.0Mbps
+vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@79.174.92.180:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5d73hwUBkVYgpoy_H4Rsq64LqklNZB-mwXcMj2W7XV0&security=reality&sid=bd0772b42160b76b&sni=fi.xenovpn.top&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%204263ms%20%7C%20%E2%86%930.0Mbps
+vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@79.174.92.180:1443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Lvq56q6vq84q7H8S4AcKMOYfAd5BTPLD4ISPd5KQ_20&security=reality&sni=nl.waterof.shop&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%204418ms%20%7C%20%E2%86%930.0Mbps
