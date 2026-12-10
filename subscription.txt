@@ -2,6 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?security=reality&sni=www.worldoftanks.eu&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&type=xhttp&host=www.worldoftanks.eu&path=%2F&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201747ms%20%7C%20%E2%86%930.0Mbps
-vless://e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be@185.65.148.53:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU&security=reality&sid=e34fbbe0114a2ae9&sni=cdnd.cyberlabgames.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20519ms%20%7C%20%E2%86%930.0Mbps
-vless://e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be@185.65.148.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=OXGyPSVw3dd6qspyGo-9Fc_hEjylc9vHVHk1I1TlPwU&security=reality&sni=cdn.cyberlabgames.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20437ms%20%7C%20%E2%86%930.0Mbps
+vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?security=reality&sni=www.worldoftanks.eu&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&type=xhttp&host=www.worldoftanks.eu&path=%2F&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%202274ms%20%7C%20%E2%86%930.0Mbps
