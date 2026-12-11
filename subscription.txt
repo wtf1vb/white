@@ -2,8 +2,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:8443?encryption=none&type=xhttp&security=reality&sni=fr3.umarketvpn.pro&pbk=8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns&sid=8b7248c446f496c5&fp=edge&path=/c32b49bf21c50290feac0d3a&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20477ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@178.173.252.245:443?sni=graywolf.corvenna.cc&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20212ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20248ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%234%20%7C%20%F0%9F%9F%A2LTE%20%7C%20266ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@graywolf.corvenna.cc:443?alpn=h3&fp=firefox&sni=graywolf.corvenna.cc#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%235%20%7C%20%F0%9F%9F%A2LTE%20%7C%20202ms%20%7C%20%E2%86%930.0Mbps
+vless://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:8443?encryption=none&type=xhttp&security=reality&sni=fr3.umarketvpn.pro&pbk=8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns&sid=8b7248c446f496c5&fp=edge&path=/c32b49bf21c50290feac0d3a&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20752ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20359ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20424ms%20%7C%20%E2%86%930.0Mbps
