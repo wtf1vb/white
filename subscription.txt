@@ -2,6 +2,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@178.173.252.245:443?sni=graywolf.corvenna.cc&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20178ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20251ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@graywolf.corvenna.cc:443?alpn=h3&fp=firefox&sni=graywolf.corvenna.cc#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20186ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@178.173.252.245:443?sni=graywolf.corvenna.cc&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20184ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20208ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://54b42635-ba6d-4b3b-8f93-019b87666bbd@graywolf.corvenna.cc:443?alpn=h3&fp=firefox&sni=graywolf.corvenna.cc#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%20180ms%20%7C%20%E2%86%930.0Mbps
