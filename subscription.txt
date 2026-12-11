@@ -2,5 +2,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:2096?encryption=none&fp=firefox&mode=auto&path=%2Fxhttp&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&security=reality&sid=1febc316&sni=n4k8s2u3p7.kaspers.icu&type=xhttp#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%205331ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%202421ms%20%7C%20%E2%86%930.0Mbps
+vless://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:8443?type=xhttp&security=reality&fp=edge&pbk=8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns&sid=8b7248c446f496c5&sni=fr3.umarketvpn.pro&path=%2Fc32b49bf21c50290feac0d3a&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%208931ms%20%7C%20%E2%86%930.0Mbps
+vless://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?flow=xtls-rprx-vision&security=reality&sni=fr3.umarketvpn.pro&fp=firefox&pbk=vsih_MV2EqBkRu_bb0Fvdrdp_1jXGbIbDUqSZeikeC4&sid=fee3f9515dab6de9&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%207227ms%20%7C%20%E2%86%930.0Mbps
+vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:2096?encryption=none&fp=firefox&mode=auto&path=%2Fxhttp&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&security=reality&sid=1febc316&sni=n4k8s2u3p7.kaspers.icu&type=xhttp#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%233%20%7C%20%F0%9F%9F%A2LTE%20%7C%206640ms%20%7C%20%E2%86%930.0Mbps
