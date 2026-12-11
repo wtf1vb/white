@@ -2,4 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://26b12f16-0241-46c1-a8b0-35e1efc7e9b1@185.86.145.83:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=cdn370.whitenetwork.cloud&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%2010045ms%20%7C%20%E2%86%930.0Mbps
+vless://26b12f16-0241-46c1-a8b0-35e1efc7e9b1@185.86.145.83:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=cdn370.whitenetwork.cloud&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%209877ms%20%7C%20%E2%86%930.0Mbps
