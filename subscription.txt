@@ -2,4 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://cd8c57f3-be88-49bc-ba4a-a21b8068da73@sub-edge-12-1g.xrent.cloud:11451?encryption=none&type=xhttp&security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&fp=chrome&spx=/&path=/&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20339ms%20%7C%20%E2%86%930.0Mbps
