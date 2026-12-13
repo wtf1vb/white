@@ -2,3 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@185.86.145.64:10452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&security=reality&sid=c8a79c7b64adca2a&sni=passport.yandex.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%208005ms%20%7C%20%E2%86%930.0Mbps
+vless://0310336b-6991-462f-9089-14611171b945@109.248.222.112:443?security=reality&sni=road.balding-lenin.org&fp=firefox&pbk=udxS1qGaMlpiC840c-mThTvRkW3d-QFvx0g46HNH8x0&sid=e6f4&type=xhttp&host=road.balding-lenin.org&path=%2Fassets%2Fv50%2Fmedia&mode=auto&extra=%7B%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%7D#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%201350ms%20%7C%20%E2%86%930.0Mbps
