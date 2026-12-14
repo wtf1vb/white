@@ -2,4 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://99797d71-e1f6-485b-ac08-0abbb5b0c3dc@185.86.145.254:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ&security=reality&sid=e93af8ee383a25ee&sni=m.vk.com&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%209220ms%20%7C%20%E2%86%930.0Mbps
+vless://34d43061-c814-4de8-a01b-7f59741090d4@185.86.145.183:9443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU&security=reality&sid=91d2d3db690f4b59&sni=passport.yandex.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%206285ms%20%7C%20%E2%86%930.0Mbps
+vless://99797d71-e1f6-485b-ac08-0abbb5b0c3dc@185.86.145.254:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ&security=reality&sid=e93af8ee383a25ee&sni=m.vk.com&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%2016563ms%20%7C%20%E2%86%930.0Mbps
