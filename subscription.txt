@@ -2,4 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://725650e1-08c3-45bf-8074-e0279f96b984@coughed-gongs.freevideochats.org:443?type=xhttp&path=%2F&host=worldoftanks.com&mode=auto&security=reality&sni=worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201513ms%20%7C%20%E2%86%930.0Mbps
+vless://99797d71-e1f6-485b-ac08-0abbb5b0c3dc@185.86.145.254:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ&security=reality&sid=e93af8ee383a25ee&sni=m.vk.com&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%2013196ms%20%7C%20%E2%86%930.0Mbps
+vless://725650e1-08c3-45bf-8074-e0279f96b984@coughed-gongs.freevideochats.org:443?type=xhttp&path=%2F&host=worldoftanks.com&mode=auto&security=reality&sni=worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%201878ms%20%7C%20%E2%86%930.0Mbps
