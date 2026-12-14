@@ -2,5 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://7de0514a-6576-4d28-af3c-49a2fcd50c62@185.86.145.183:43717?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=WJ97Fo3Ts8W12JpmhB2GQXjrrcOEL1CJI6O75Ml7Rgs&security=reality&sid=9194f77d4f0e00ea&sni=smotrim.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20785ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20496ms%20%7C%20%E2%86%930.0Mbps
+vless://7de0514a-6576-4d28-af3c-49a2fcd50c62@185.86.145.183:43717?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=WJ97Fo3Ts8W12JpmhB2GQXjrrcOEL1CJI6O75Ml7Rgs&security=reality&sid=9194f77d4f0e00ea&sni=smotrim.ru&type=raw#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20762ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20420ms%20%7C%20%E2%86%930.0Mbps
