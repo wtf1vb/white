@@ -2,5 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://cbbd7ff2-e4ed-4d16-9b60-ad988b71188a@sub-edge-12-1g.xrent.cloud:11451?encryption=none&type=xhttp&security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&fp=chrome&spx=/&path=/&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20361ms%20%7C%20%E2%86%930.0Mbps
-hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20392ms%20%7C%20%E2%86%930.0Mbps
+vless://cbbd7ff2-e4ed-4d16-9b60-ad988b71188a@sub-edge-12-1g.xrent.cloud:11451?encryption=none&type=xhttp&security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&fp=chrome&spx=/&path=/&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20636ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%20298ms%20%7C%20%E2%86%930.0Mbps
