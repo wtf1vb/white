@@ -2,4 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@dd44c3x.ge2.silvermoss.top:443?encryption=none&type=xhttp&security=reality&sni=dd44c3x.ge2.silvermoss.top&pbk=JP5O0v0phRawILfx91liTeOBytqZi3Pa9xLDe27WIHo&sid=94072be2a063492e&fp=firefox&spx=/&path=/c640ef970832&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%202026ms%20%7C%20%E2%86%930.0Mbps
+vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@dd44c3x.ge2.silvermoss.top:443?encryption=none&type=xhttp&security=reality&sni=dd44c3x.ge2.silvermoss.top&pbk=JP5O0v0phRawILfx91liTeOBytqZi3Pa9xLDe27WIHo&sid=94072be2a063492e&fp=firefox&spx=/&path=/c640ef970832&mode=auto#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%202309ms%20%7C%20%E2%86%930.0Mbps
