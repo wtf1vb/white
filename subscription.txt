@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+hysteria2://b332ac2f-9cf4-43ca-ad57-191c52b8ca5f@158.160.143.248:7777?sni=wl2.axiomahub.win&fp=firefox&alpn=h3#%F0%9F%87%BD%F0%9F%87%BD%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%20285ms%20%7C%20%E2%86%930.0Mbps
