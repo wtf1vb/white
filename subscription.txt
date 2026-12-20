@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?type=tcp&security=reality&sni=se.bvps.cloud&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA%20GidroksiFree%20%231%20%7C%20%F0%9F%9B%A1%D0%91%D0%A1%20%7C%20%F0%9F%9F%A2LTE%20%7C%205479ms%20%7C%20%E2%86%930.0Mbps
