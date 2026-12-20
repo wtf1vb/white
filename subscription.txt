@@ -2,4 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://2a4f9963-d5a9-455b-b351-cf34e7e70757@46.149.76.251:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&sid=99b8d353e73e0b27&sni=www.blokker.nl#%F0%9F%87%B3%F0%9F%87%B1%20GidroksiFree%20%231%20%7C%20%F0%9F%9B%A1%D0%91%D0%A1%20%7C%20%F0%9F%9F%A2LTE%20%7C%20492ms%20%7C%20%E2%86%930.0Mbps
