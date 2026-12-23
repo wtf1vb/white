@@ -2,3 +2,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+hysteria2://35d1c03e-669f-4a93-a117-645882aa4734@46.8.210.117:18241?sni=work.sywl2live.us&fp=edge&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201144ms%20%7C%20%E2%86%930.0Mbps
+hysteria2://35d1c03e-669f-4a93-a117-645882aa4734@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%202662ms%20%7C%20%E2%86%930.0Mbps
