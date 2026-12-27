@@ -2,3 +2,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
+vless://0658574f-ae36-4b4f-8adc-36d673d81bde@31.177.111.185:8373?security=reality&sni=api.dobro.ru&fp=firefox&pbk=cQGd8v-vrw5TE7hYUyyhY0v7C9X3kPzBxD4U7Mm-KV4&sid=102de9731e499232&type=xhttp&path=%2Fwhite%2F5821%2F&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%E2%9E%9C%F0%9F%87%A9%F0%9F%87%AA%20GidroksiFree%20%231%20%7C%20%F0%9F%94%97%D0%9A%D0%B0%D1%81%D0%BA%D0%B0%D0%B4%20%7C%20%F0%9F%9B%A1%D0%91%D0%A1%20%7C%20%F0%9F%9F%A2LTE%20%7C%208174ms%20%7C%20%E2%86%930.0Mbps
