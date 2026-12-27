@@ -2,5 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://f04d31ee-b6f8-41e3-9465-d91d5713f68d@79.141.167.137:443?pbk=IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg&sid=52b943d92ae0740f&security=reality&type=raw&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%A6%20GidroksiFree%20%231%20%7C%20%F0%9F%9B%A1%D0%91%D0%A1%20%7C%20%F0%9F%9F%A2LTE%20%7C%2010515ms%20%7C%20%E2%86%930.0Mbps
-vless://cc1d318c-81e4-4ff7-a564-594e3ed35be9@201.24.204.103:443?type=raw&flow=xtls-rprx-vision&sni=wicker-fen.cdn.cachefleet.com&fp=firefox&security=reality&pbk=JzfSfwx-x_kGPUohQaB5OROWuWwUtZASF0q9bS2wkXg&sid=13f5d9e23bd4d40b#%F0%9F%87%AB%F0%9F%87%AE%E2%9E%9C%F0%9F%87%B7%F0%9F%87%BA%20GidroksiFree%20%232%20%7C%20%F0%9F%94%97%D0%9A%D0%B0%D1%81%D0%BA%D0%B0%D0%B4%20%7C%20%F0%9F%9F%A2LTE%20%7C%20373ms%20%7C%20%E2%86%930.0Mbps
