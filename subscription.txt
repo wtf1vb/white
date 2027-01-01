@@ -2,4 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://adb7d51a-d23f-4ba4-8cd0-a080fc18ae47@185.86.145.31:20001?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Nm9CbPW-VXmcLPmEK3rUPTj3NDZI-P6IjBJX48ttlC8&security=reality&sid=1e3628c4005d9149&sni=api-maps.yandex.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20GidroksiFree%20%231%20%7C%20%F0%9F%9F%A2LTE%20%7C%201801ms%20%7C%20%E2%86%930.0Mbps
