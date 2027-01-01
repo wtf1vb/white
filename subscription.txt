@@ -2,5 +2,3 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-update-interval: 1
 #support-url: https://t.me/gidroksi_supportbot
-vless://64790fe1-c8da-4241-8b1c-790c5e9a5a43@185.86.145.174:20004?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%E2%9E%9C%F0%9F%87%B3%F0%9F%87%B1%20GidroksiFree%20%231%20%7C%20%F0%9F%94%97%D0%9A%D0%B0%D1%81%D0%BA%D0%B0%D0%B4%20%7C%20%F0%9F%9B%A1%D0%91%D0%A1%20%7C%20%F0%9F%9F%A2LTE%20%7C%20689ms%20%7C%20%E2%86%930.0Mbps
-vless://58dd4bff-8652-41c1-b2df-f18da4874436@185.86.145.50:10488?flow=xtls-rprx-vision&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20GidroksiFree%20%232%20%7C%20%F0%9F%9F%A2LTE%20%7C%207644ms%20%7C%20%E2%86%930.0Mbps
